@@ -1,0 +1,12 @@
+feb. 21st, ~6:30pm ET:
+- PDF document - added clarification notes to PDF about floor cost and provided an example calculation (piazza @352)
+- warehouse.py - updated docstring to specify DP instead of A* (piazza @352)
+
+feb. 23rd, ~11:20pm ET:
+- visualizer.py - fix bug to display the correct score when using the GUI.
+
+feb. 24th, 12:01am ET:
+- testing_suite_partA and partB - updated test case numbering.
+
+mar. 8th 8:33 am ET:
+- update test case numbering in PDF doc (piazza @652)
